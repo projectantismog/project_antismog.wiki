@@ -1,0 +1,2 @@
+* https://guides.github.com/activities/hello-world/[Git tutorial]
+* https://drive.google.com/open?id=1JeVRr67UDoGxLb5IAXXy1b90hImngVBW[Prezentacje oraz ebook]
